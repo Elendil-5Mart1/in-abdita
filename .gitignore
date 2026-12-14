@@ -1,0 +1,4 @@
+# L'installateur va dans la release, pas dans le dépôt
+*.exe
+Thumbs.db
+desktop.ini
