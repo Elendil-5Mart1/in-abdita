@@ -19,15 +19,17 @@ The game is in **English, French and Italian**. It plays offline and your progre
 ## The game
 
 - **Nine themes, three levels each:** unclassified files, haunted houses, witches, secret societies, vampires, mystery hunters, star gates, Atlantis and the cosmos.
-- **No timer.** Find 80% of the objects to earn a star and open the next level, then 90% and 100% for the other two.
+- **No timer.** Find 60% of the objects to earn a star and open the next level, then 80% and 100% for the other two.
 - **A little help:** a magnifier, and three hints per level.
 - **Night versions:** earn a star, then come back to the same scene with only a flashlight.
-- **Two bonus card games**, for those who look closely at the title screen.
+- **Nine bonus card games**, one per theme: earn a star in every level of a theme, and something appears in the shadows of the title screen. Solitaire, scopa, briscola, crazy eights, pyramid, golf, memory, seven and a half, and an oracle that reads the cards.
+- **A case to close:** the next themes stay hidden on the case board until you reach them, and the investigation has an ending.
 
 | | |
 |---|---|
 | ![The Archaeologist's Study](screenshots/atlantis.jpg) | ![The Village Herbalist](screenshots/witches.jpg) |
 | ![The Inn Below the Castle](screenshots/vampires.jpg) | ![The case board](screenshots/case-board.jpg) |
+| ![The title screen](screenshots/title.jpg) | ![The oracle, one of the bonus card games](screenshots/oracle.jpg) |
 
 ## Controls
 
@@ -44,7 +46,7 @@ Everything works with the mouse. Shortcuts during a level:
 
 ## En français
 
-Un jeu d'objets cachés gratuit pour Windows : 27 scènes, 714 objets à trouver, sans chronomètre. [Téléchargez la dernière version](https://github.com/Elendil-5Mart1/in-abdita/releases/latest) (le fichier qui finit par `-setup.exe`) et lancez-la. Si Windows affiche « Windows a protégé votre ordinateur », cliquez sur **Informations complémentaires**, puis **Exécuter quand même**. Le jeu prend la langue de votre Windows, et vous pouvez en changer dans les options.
+Un jeu d'objets cachés gratuit pour Windows : 27 scènes, 714 objets à trouver, sans chronomètre, et neuf jeux de cartes à débloquer. [Téléchargez la dernière version](https://github.com/Elendil-5Mart1/in-abdita/releases/latest) (le fichier qui finit par `-setup.exe`) et lancez-la. Si Windows affiche « Windows a protégé votre ordinateur », cliquez sur **Informations complémentaires**, puis **Exécuter quand même**. Le jeu prend la langue de votre Windows, et vous pouvez en changer dans les options.
 
 ## Credits
 
